@@ -30,6 +30,8 @@
         --accent-dark: #c14a20;
         --plum: #6f2f59;
         --gold: #d9a441;
+        --holiday: #9c1f1f;
+        --holiday-dark: #7a1515;
         --line: #e8ddcd;
         --shadow: 0 20px 45px -20px rgba(66, 38, 15, 0.25);
         --radius: 20px;
@@ -656,6 +658,74 @@
         font-weight: 500;
       }
 
+      /* ---------- HOLIDAY PROMO ---------- */
+      .holiday-promo {
+        background: linear-gradient(135deg, var(--holiday-dark), var(--holiday) 55%, var(--plum));
+        color: #fdf3e7;
+      }
+
+      .holiday-grid {
+        display: grid;
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 56px;
+        align-items: center;
+      }
+
+      .holiday-media {
+        max-width: 360px;
+        margin: 0 auto;
+        border-radius: var(--radius);
+        overflow: hidden;
+        box-shadow: 0 24px 50px -18px rgba(0, 0, 0, 0.45);
+      }
+
+      .holiday-media img {
+        width: 100%;
+        display: block;
+      }
+
+      .holiday-eyebrow {
+        color: var(--gold);
+      }
+
+      .holiday-copy h2 {
+        color: #fff9f2;
+        font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+        margin: 14px 0 18px;
+        line-height: 1.25;
+      }
+
+      .holiday-copy p {
+        color: rgba(253, 243, 231, 0.88);
+        line-height: 1.75;
+        font-size: 1.02rem;
+        margin-bottom: 14px;
+      }
+
+      .holiday-copy strong {
+        color: var(--gold);
+      }
+
+      .btn-holiday {
+        background: var(--gold);
+        color: #3a1c10;
+        box-shadow: 0 14px 30px -12px rgba(217, 164, 65, 0.55);
+      }
+
+      .btn-holiday:hover {
+        background: #c8922f;
+      }
+
+      .btn-ghost-light {
+        background: transparent;
+        border-color: rgba(253, 243, 231, 0.4);
+        color: #fff9f2;
+      }
+
+      .btn-ghost-light:hover {
+        border-color: #fff9f2;
+      }
+
       /* ---------- FAQ ---------- */
       .faq-list {
         max-width: 760px;
@@ -925,6 +995,15 @@
           grid-template-columns: 1fr;
         }
 
+        .holiday-grid {
+          grid-template-columns: 1fr;
+          gap: 32px;
+        }
+
+        .holiday-media {
+          max-width: 260px;
+        }
+
         .facts-strip {
           grid-template-columns: repeat(2, 1fr);
         }
@@ -1126,6 +1205,38 @@
                 <div class="label">Cost</div>
                 <div class="value">Free<br /><span class="muted">dinner included every week</span></div>
               </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HOLIDAY PROMO ================= -->
+      <section class="holiday-promo" data-reveal>
+        <div class="container holiday-grid">
+          <div class="holiday-media">
+            <img
+              src="images/christmas-feature.jpg"
+              alt="A gift tag reading 'Try Alpha' with the handwritten question: what if Christmas never had to end?"
+              loading="lazy"
+            />
+          </div>
+          <div class="holiday-copy">
+            <span class="eyebrow holiday-eyebrow">✦ Holiday &amp; New Year Season</span>
+            <h2>What if Christmas never had to end?</h2>
+            <p>
+              The kindness from a stranger. The wonder of a good story. The
+              laughter around a shared table. This season, Alpha is making
+              room for the conversations that matter, over good food, no
+              pressure, no strings attached.
+            </p>
+            <p>
+              We're carrying that same spirit into the New Year, same
+              table, same honest questions, starting back up
+              <strong>Wednesdays from January 20</strong>.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-holiday" href="#join">Discover It</a>
+              <a class="btn btn-ghost-light" href="#about">What is Alpha?</a>
             </div>
           </div>
         </div>
